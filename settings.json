@@ -41,7 +41,7 @@
     "auto-reconnect-delay": 2000,
     "max-reconnect-delay": 120000,
     "auto-presence": {
-      "enabled": false,
+      "enabled": true,
       "check-interval": 15000,
       "ignored-players": []
     }
