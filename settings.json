@@ -43,7 +43,7 @@
     "auto-presence": {
       "enabled": true,
       "check-interval": 15000,
-      "ignored-players": [sjkavin]
+      "ignored-players": []
     }
   },
   "movement": {
